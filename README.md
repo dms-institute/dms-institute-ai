@@ -3,7 +3,7 @@
 Plugin + profile overlay for upstream **DeepSeek Harness** (`dsh`). Persona, Franklin MCP,
 strict **FEL** tools, FEEL, and a DMS Planner plugin.
 
-New contributors: see [START_HERE.md](START_HERE.md).
+Part of the [Dynamical Motif Systems Institute (DMSI)](https://dmsinstitute.org). New contributors: see [START_HERE.md](START_HERE.md).
 
 This is **not** a fork of `deepseek-ai/DeepSeek-Harness`, and it is **not** a standalone app.
 People install upstream DSH themselves, clone this repo, then load it as a web-profile patch.
